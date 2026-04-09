@@ -29,7 +29,8 @@ main {
 section {
   background-color: white;
   padding: 20px;
-  margin-bottom: 20px;
+  width: 90%;
+  margin-bottom: 20px auto;
   border-radius: 10px;
 }
 h2, h3 {
@@ -50,7 +51,8 @@ footer {
 
 
 table {
-  width: 600px;
+  width: 100%;
+  max-width: 600px;
   table-layout: fixed;
   border-collapse: collapse;
   margin: 20px auto;
@@ -79,7 +81,8 @@ tr:hover {
 form {
   background-color: white;
   padding: 20px;
-  width: 300px;
+  width: 90%;
+  max-width: 300px;
   border-radius: 10px;
   margin: 20px;
 }
